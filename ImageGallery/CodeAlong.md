@@ -2,10 +2,10 @@
 In this activity, select and place images for your own website gallery!
 
 ## Part One: Setup
-Development will take place in [HyTOP](https://hylandtechoutreach.github.io/coding-activities/GeneralTips#hytop).
+Development will take place in [HyTOP](https://hylandtechoutreach.github.io/coding-activities/HyTopGuide.html).
 
 1. Click the link to go the starter project: [https://hytop.onrender.com/e/image-gallery](https://hytop.onrender.com/e/image-gallery)
-1. In HyTOP, click the "fork" button in the upper left to create your own editable copy of the project
+2. In HyTOP, click the "fork" button in the upper left to create your own editable copy of the project
 
 That's all the setup required - now you're ready to start coding!
 
@@ -21,7 +21,7 @@ Change the words to be whatever you'd like for _your_ gallery! For example, if y
 
 ```html
 <h1>GUILLERMO'S GALLERY</h1>
-<p>images of old ads only</h1>
+<p>images of old ads only</p>
 ```
 
 >Note that only the normal words should change - the `<h1>`, `</h1>`, `<p>` and `</p>` should all remain the same
@@ -75,7 +75,7 @@ Changing that line of code will update the current gallery picture!
 ### Finding a New Picture
 To replace the current image, a new image will be required - so find one!
 
-1. Open a new browser tab and go to somewhere like [Google Images](https://google.com/images/) or [Bing Images](https://www.bing.com/images/search?q=google+images&form=HDRSC3&first=1)
+1. Open a new browser tab and go to somewhere like [Google Images](https://images.google.com/) or [Bing Images](https://www.bing.com/images/search?q=google+images&form=HDRSC3&first=1)
 1. Search for something appropriate (if you're Guillermo, maybe search for [Gucci Cat Ad](https://www.google.com/search?sca_esv=36dda3bfb8333fa2&rlz=1C1GCEA_enUS1114US1114&sxsrf=AKL5yDghUx2_w8qXDjyRfhFCmyTVq5RZAw:1797273553943&udm=2&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_koHVe5RLSnJlTH2QYaq_YVWJKALjCNlIJviHEZmQkH1v0iYpCrBG8JThOi_XJE2meg5X4qxN2dFuej1xsn0G4PSc0mGeTItWOtg9wbuaWaCbQfp1oAPt_0mg8zGaHwxcuJM3owQr8eChllrRbYNVeVXcAFQYgDwAPpvUMKU7bRnCoYppxLb6QjqM9dis_FBEmr_iBKg&q=gucci+cat+ad&sa=X&sqi=2&ved=2ahUKEwj8u_zdxdOYAxWthIkEHcOpBysQtKgLegQIGxAB&biw=1920&bih=959&dpr=1))
 1. Click on the image you would like to use
 1. When it appears, right click and select "Copy image link"
@@ -88,7 +88,7 @@ Now, the image address is stored on the clipboard!
 On the `<img` line of code, removing the `https://picsum.photos/1000` from in between `"` and `"`. Then, paste the newly copied URL right between them! It should look something like this:
 
 ```html
-<img src="https://hylandtechoutreach.github.io/coding-activities/Assets/Gallery/Gucci.webp" caption="A random image">
+<img src="https://mydomain.com/Gucci.webp" caption="A random image">
 ```
 
 Save the file to see the new picture appear!
@@ -97,7 +97,7 @@ Save the file to see the new picture appear!
 The `caption` attribute, with text between `"` and `"`, controls the little blurb under the picture. Change that as well to say something about your new image:
 
 ```html
-<img src="https://hylandtechoutreach.github.io/coding-activities/Assets/Gallery/Gucci.webp" caption="Ad for Gucci">
+<img src="https://mydomain.com/Gucci.webp" caption="Ad for Gucci">
 ```
 
 ## Part Five: More Images

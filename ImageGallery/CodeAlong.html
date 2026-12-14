@@ -794,7 +794,7 @@
                                 <h1 id="code-along-image-gallery-website">Code-Along: Image Gallery Website</h1>
 <p>In this activity, select and place images for your own website gallery!</p>
 <h2 id="part-one-setup">Part One: Setup</h2>
-<p>Development will take place in <a href="https://hylandtechoutreach.github.io/coding-activities/GeneralTips#hytop" target="_blank">HyTOP</a>.</p>
+<p>Development will take place in <a href="https://hylandtechoutreach.github.io/coding-activities/HyTopGuide.html" target="_blank">HyTOP</a>.</p>
 <ol>
 <li>Click the link to go the starter project: <a href="https://hytop.onrender.com/e/image-gallery" target="_blank">https://hytop.onrender.com/e/image-gallery</a></li>
 <li>In HyTOP, click the &quot;fork&quot; button in the upper left to create your own editable copy of the project</li>
@@ -807,7 +807,7 @@
 </code></pre>
 <p>Change the words to be whatever you&apos;d like for <em>your</em> gallery! For example, if your name were Guillermo and you wanted to collect pictures of old advertisements, your code might look like this:</p>
 <pre><code class="lang-html"><span class="hljs-tag">&lt;<span class="hljs-name">h1</span>&gt;</span>GUILLERMO&apos;S GALLERY<span class="hljs-tag">&lt;/<span class="hljs-name">h1</span>&gt;</span>
-<span class="hljs-tag">&lt;<span class="hljs-name">p</span>&gt;</span>images of old ads only<span class="hljs-tag">&lt;/<span class="hljs-name">h1</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">p</span>&gt;</span>images of old ads only<span class="hljs-tag">&lt;/<span class="hljs-name">p</span>&gt;</span>
 </code></pre>
 <blockquote>
 <p>Note that only the normal words should change - the <code>&lt;h1&gt;</code>, <code>&lt;/h1&gt;</code>, <code>&lt;p&gt;</code> and <code>&lt;/p&gt;</code> should all remain the same</p>
@@ -847,7 +847,7 @@
 <h3 id="finding-a-new-picture">Finding a New Picture</h3>
 <p>To replace the current image, a new image will be required - so find one!</p>
 <ol>
-<li>Open a new browser tab and go to somewhere like <a href="https://google.com/images/" target="_blank">Google Images</a> or <a href="https://www.bing.com/images/search?q=google+images&amp;form=HDRSC3&amp;first=1" target="_blank">Bing Images</a></li>
+<li>Open a new browser tab and go to somewhere like <a href="https://images.google.com/" target="_blank">Google Images</a> or <a href="https://www.bing.com/images/search?q=google+images&amp;form=HDRSC3&amp;first=1" target="_blank">Bing Images</a></li>
 <li>Search for something appropriate (if you&apos;re Guillermo, maybe search for <a href="https://www.google.com/search?sca_esv=36dda3bfb8333fa2&amp;rlz=1C1GCEA_enUS1114US1114&amp;sxsrf=AKL5yDghUx2_w8qXDjyRfhFCmyTVq5RZAw:1797273553943&amp;udm=2&amp;fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_koHVe5RLSnJlTH2QYaq_YVWJKALjCNlIJviHEZmQkH1v0iYpCrBG8JThOi_XJE2meg5X4qxN2dFuej1xsn0G4PSc0mGeTItWOtg9wbuaWaCbQfp1oAPt_0mg8zGaHwxcuJM3owQr8eChllrRbYNVeVXcAFQYgDwAPpvUMKU7bRnCoYppxLb6QjqM9dis_FBEmr_iBKg&amp;q=gucci+cat+ad&amp;sa=X&amp;sqi=2&amp;ved=2ahUKEwj8u_zdxdOYAxWthIkEHcOpBysQtKgLegQIGxAB&amp;biw=1920&amp;bih=959&amp;dpr=1" target="_blank">Gucci Cat Ad</a>)</li>
 <li>Click on the image you would like to use</li>
 <li>When it appears, right click and select &quot;Copy image link&quot;<ul>
@@ -859,12 +859,12 @@
 <p>Now, the image address is stored on the clipboard!</p>
 <h3 id="changing-the-image-url">Changing the Image URL</h3>
 <p>On the <code>&lt;img</code> line of code, removing the <code>https://picsum.photos/1000</code> from in between <code>&quot;</code> and <code>&quot;</code>. Then, paste the newly copied URL right between them! It should look something like this:</p>
-<pre><code class="lang-html"><span class="hljs-tag">&lt;<span class="hljs-name">img</span> <span class="hljs-attr">src</span>=<span class="hljs-string">&quot;https://hylandtechoutreach.github.io/coding-activities/Assets/Gallery/Gucci.webp&quot;</span> <span class="hljs-attr">caption</span>=<span class="hljs-string">&quot;A random image&quot;</span>&gt;</span>
+<pre><code class="lang-html"><span class="hljs-tag">&lt;<span class="hljs-name">img</span> <span class="hljs-attr">src</span>=<span class="hljs-string">&quot;https://mydomain.com/Gucci.webp&quot;</span> <span class="hljs-attr">caption</span>=<span class="hljs-string">&quot;A random image&quot;</span>&gt;</span>
 </code></pre>
 <p>Save the file to see the new picture appear!</p>
 <h3 id="changing-the-caption">Changing the Caption</h3>
 <p>The <code>caption</code> attribute, with text between <code>&quot;</code> and <code>&quot;</code>, controls the little blurb under the picture. Change that as well to say something about your new image:</p>
-<pre><code class="lang-html"><span class="hljs-tag">&lt;<span class="hljs-name">img</span> <span class="hljs-attr">src</span>=<span class="hljs-string">&quot;https://hylandtechoutreach.github.io/coding-activities/Assets/Gallery/Gucci.webp&quot;</span> <span class="hljs-attr">caption</span>=<span class="hljs-string">&quot;Ad for Gucci&quot;</span>&gt;</span>
+<pre><code class="lang-html"><span class="hljs-tag">&lt;<span class="hljs-name">img</span> <span class="hljs-attr">src</span>=<span class="hljs-string">&quot;https://mydomain.com/Gucci.webp&quot;</span> <span class="hljs-attr">caption</span>=<span class="hljs-string">&quot;Ad for Gucci&quot;</span>&gt;</span>
 </code></pre>
 <h2 id="part-five-more-images">Part Five: More Images</h2>
 <p>Now comes the most important part of this activity: finding and selecting the perfect set of images for your site. Generally, follow this process:</p>
@@ -946,7 +946,7 @@
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"Code-Along","level":"1.12.1","depth":2,"next":{"title":"Group Activity","level":"1.12.2","depth":2,"path":"ImageGallery/GroupActivity.md","ref":"./ImageGallery/GroupActivity.md","articles":[]},"previous":{"title":"Web: Image Gallery","level":"1.12","depth":1,"path":"ImageGallery/StudentDesc.md","ref":"./ImageGallery/StudentDesc.md","articles":[{"title":"Code-Along","level":"1.12.1","depth":2,"path":"ImageGallery/CodeAlong.md","ref":"./ImageGallery/CodeAlong.md","articles":[]},{"title":"Group Activity","level":"1.12.2","depth":2,"path":"ImageGallery/GroupActivity.md","ref":"./ImageGallery/GroupActivity.md","articles":[]}]},"dir":"ltr"},"config":{"plugins":["toggle-chapters"],"styles":{"pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css","website":"styles/website.css"},"pluginsConfig":{"toggle-chapters":{},"highlight":{},"search":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"fontsettings":{"theme":"white","family":"sans","size":2},"theme-default":{"styles":{"pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css","website":"styles/website.css"},"showLevel":false}},"theme":"default","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"structure":{"langs":"LANGS.md","readme":"BOOKREADME.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"Coding Activities","gitbook":"*"},"file":{"path":"ImageGallery/CodeAlong.md","mtime":"2026-12-14T19:57:46.874Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2026-12-14T19:58:17.750Z"},"basePath":"..","book":{"language":""}});
+            gitbook.page.hasChanged({"page":{"title":"Code-Along","level":"1.12.1","depth":2,"next":{"title":"Group Activity","level":"1.12.2","depth":2,"path":"ImageGallery/GroupActivity.md","ref":"./ImageGallery/GroupActivity.md","articles":[]},"previous":{"title":"Web: Image Gallery","level":"1.12","depth":1,"path":"ImageGallery/StudentDesc.md","ref":"./ImageGallery/StudentDesc.md","articles":[{"title":"Code-Along","level":"1.12.1","depth":2,"path":"ImageGallery/CodeAlong.md","ref":"./ImageGallery/CodeAlong.md","articles":[]},{"title":"Group Activity","level":"1.12.2","depth":2,"path":"ImageGallery/GroupActivity.md","ref":"./ImageGallery/GroupActivity.md","articles":[]}]},"dir":"ltr"},"config":{"plugins":["toggle-chapters"],"styles":{"pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css","website":"styles/website.css"},"pluginsConfig":{"toggle-chapters":{},"highlight":{},"search":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"fontsettings":{"theme":"white","family":"sans","size":2},"theme-default":{"styles":{"pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css","website":"styles/website.css"},"showLevel":false}},"theme":"default","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"structure":{"langs":"LANGS.md","readme":"BOOKREADME.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"Coding Activities","gitbook":"*"},"file":{"path":"ImageGallery/CodeAlong.md","mtime":"2026-12-14T20:05:25.290Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2026-12-14T20:05:55.657Z"},"basePath":"..","book":{"language":""}});
         });
     </script>
 </div>
