@@ -13,6 +13,7 @@ This page contains lesson plans for a variety of coding activities.
 | [Fill-In-The-Blank 3D Game](ThreeJs3dGame/README.md) | Three.js | 45m |
 | [Retro Platformer Game](MakeCodeArcadeGameDesign/README.md) | MakeCode Arcade | 60m |
 | [3D Worlds with A-Frame](AFrame3dWorlds/README.md) | A-Frame | 40m |
+| [Image Gallery](./ImageGallery/README.md) | HTML & CSS | 60m |
 
 ## General Tips
 Read through [these tips](GeneralTips.md) for some best practices around these lessons!
