@@ -37,3 +37,6 @@ Here are some coding activities! Access this content at **[short.hyland.com/codi
 
 ## A-Frame: [3D Worlds](AFrame3dWorlds/StudentDesc.md)
 [Click here to begin](https://hytop.onrender.com/e/aframe-steam)
+
+## HTML & CSS: [Image Gallery](./ImageGallery/StudentDesc.md)
+[Click here to begin](https://hytop.onrender.com/e/image-gallery)

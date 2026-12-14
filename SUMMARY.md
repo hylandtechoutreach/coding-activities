@@ -39,4 +39,7 @@
   - [Code-Along](AFrame3dWorlds/WorldbuildingCodeAlong.md)
   - [Resources](./AFrame3dWorlds/Resources.md)
   - [Adding a Model](./AFrame3dWorlds/AddingModels.md)
+- [Web: Image Gallery](./ImageGallery/StudentDesc.md)
+  - [Code-Along](./ImageGallery/CodeAlong.md)
+  - [Group Activity](./ImageGallery/GroupActivity.md)
 - [HyTOP Guide](./HyTopGuide.md)
