@@ -18,7 +18,7 @@ In the [introductory presentation](https://docs.google.com/presentation/d/1SD-pe
 The first activity involves creating a simple website with a curated selection of images. Walk through the [code-along instructions](./CodeAlong.md) with the students to help them build their own gallery website.
 
 ## Group Activity: 3D Gallery Walk
-The second activity involves adding images to a three-dimensional art gallery. For this activity, students should be split into multiple teams. There should be ~4 students per team. Each team will be tasked with combining their image choices to create one ultimate 3D gallery walk experience.
+The second activity involves adding images to a three-dimensional art gallery. For this activity, students should be split into multiple teams. There should be ~4 students per team. Each team will be tasked with combining their image choices to create one ultimate 3D gallery walk experience. Students can follow [these instructions](./GroupActivity.md).
 
 ### Start: No Computer
 For the first part of the activity, students do not need to code anything. It's all about each of them picking an image to add to the gallery.
