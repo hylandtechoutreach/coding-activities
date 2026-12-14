@@ -21,21 +21,7 @@ Tell the students to follow along by typing what you type - but they are welcome
 There is also some explanatory text in the instructions - feel free to skip past that, or review it as desired. Some of it should have been covered in the introduction.
 
 ## HyTOP
-[HyTOP](https://hytop.onrender.com) (the **Hy**land **T**ech **O**utreach **P**ortal) is a place for students to build and host websites online. Projects (like [this starter](https://hytop.onrender.com/e/www)) can be forked:  
-
-  ![](Assets/HyTopFork.png)
-
-...edited:  
-
-  ![](Assets/HyTopEdit.png)
-
-...saved:  
-
-  ![](Assets/HyTopSave.png)
-
-...and shared:  
-
-  ![](Assets/HyTopSave.png)
+HyTOP is used for several of the coding activities in this repository. There is a [guide](./HyTopGuide.md) that briefly explains it. 
 
 ## Blooket
 [Blooket](https://www.blooket.com/) is a fun formative assessment tool that's similar to Kahoot, but more game-based. There are a variety of game modes where the students compete against each other in different ways. Answering questions correctly helps them achieve more success in each game.
