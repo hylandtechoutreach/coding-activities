@@ -1,7 +1,11 @@
 let candyCount = 0;
-let candyUrl = "https://cdn2.steamgriddb.com/icon/0f4a9d4b124b06265ab3c33aa3fcf992.png";
+let candyUrl = "https://github.com/hylandtechoutreach/coding-activities/blob/main/Assets/Candy/candy.gif?raw=true";
 
 function clickCandy() {
   candyCount = candyCount + 1;
-  updateCandyCount();
+  updateCandyCount(candyCount, candyUrl);
+}
+
+function autoCandy() {
+  setInterval(clickCandy, 1000);
 }
