@@ -1,15 +1,27 @@
-function updateCandyCount(candyCount, candyUrl) {
+function updateDisplay() {
+  if (typeof candyCount === "undefined") {
+    candyCount = 0;
+  }
+
+  if (typeof candyUrl === "undefined") {
+    candyUrl = "https://github.com/hylandtechoutreach/coding-activities/blob/main/Assets/Candy/candy.gif?raw=true";
+  }
+
+  if (typeof candyCount === "undefined") {
+    candyCount = 0;
+  }
+
   const statsElement = document.querySelector("#stats");
   const candyContainer = document.querySelector("#container");
   statsElement.innerHTML = `you have ${candyCount} piece${candyCount === 1 ? "" : "s"} of candy`;
-  let containerHtml = "";
-  for (let i = 0; i < candyCount && i < 10000; i++) {
-    containerHtml += `<img src="${candyUrl}">`;
-  }
 
-  if (candyCount >= 10000) {
-    containerHtml += "...etc...";
-  }
+  let containerKidCount = candyContainer.querySelectorAll("img").length;
 
-  candyContainer.innerHTML = containerHtml;
+  while (containerKidCount < 10000 && containerKidCount < candyCount) {
+    const newImg = document.createElement("img")
+    newImg.src = candyUrl;
+    newImg.onclick = clickCandy;
+    candyContainer.appendChild(newImg);
+    containerKidCount++;
+  }
 }

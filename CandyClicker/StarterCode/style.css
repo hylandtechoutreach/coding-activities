@@ -27,3 +27,19 @@ p {
   overflow: auto;
   padding: 10px;
 }
+
+img {
+  transition: 200ms;
+  cursor: pointer;
+  image-rendering: pixelated;
+}
+
+img:hover {
+  transform: rotate(5deg) scale(1.5);
+  filter: hue-rotate(-180deg);
+}
+
+img:active {
+  transform: rotate(10deg) scale(2);
+  filter: hue-rotate(-360deg);
+}
