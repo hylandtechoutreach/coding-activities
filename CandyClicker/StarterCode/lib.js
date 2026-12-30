@@ -4,7 +4,7 @@ function updateDisplay() {
   }
 
   if (typeof candyUrl === "undefined") {
-    candyUrl = "https://github.com/hylandtechoutreach/coding-activities/blob/main/Assets/Candy/candy.gif?raw=true";
+    candyUrl = "https://github.com/hylandtechoutreach/coding-activities/blob/main/Assets/Candy/ImgNotFound.png?raw=true";
   }
 
   if (typeof candyCount === "undefined") {
