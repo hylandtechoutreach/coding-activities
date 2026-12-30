@@ -1,0 +1,28 @@
+<html>
+  <body>
+    <h1>CAT CLICKER</h1>
+    <p id="stats"></p>
+    <button onclick="clickCat()">Give Me A Cat Please</button>
+    <p></p>
+
+    <script>
+      let catCount = 0;
+      let statsTableElement = document.querySelector("#stats");
+
+      function clickCat() {
+        catCount = catCount + 1;
+        const newCatImg = document.createElement("img");
+        newCatImg.src = "https://i.pinimg.com/originals/4a/29/97/4a2997ff3bc339c9f1527b1a19ec9f40.gif";
+        document.body.appendChild(newCatImg);
+        updateCatCount();
+      }
+
+      function updateCatCount() {
+        statsTableElement.innerHTML = `you have ${catCount} cat${catCount === 1 ? "" : "s"}`;
+      }
+
+      setInterval(clickCat, 10000);
+      updateCatCount();
+    </script>
+  </body>
+</html>

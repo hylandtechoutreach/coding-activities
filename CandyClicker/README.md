@@ -18,5 +18,3 @@ Give the students ~12 minutes to play the [Idle Clicker](https://hytop.onrender.
 
 ## Group Activity: Candy Tier List
 For this activity, group students into teams of 5. Each group should go to the [Candy Tier List Builder](https://hytop.onrender.com/tier-list) site.
-
-## Formative Assessment: Blooket
