@@ -7,8 +7,8 @@ function updateDisplay() {
     candyUrl = "https://github.com/hylandtechoutreach/coding-activities/blob/main/Assets/Candy/ImgNotFound.png?raw=true";
   }
 
-  if (typeof candyCount === "undefined") {
-    candyCount = 0;
+  if (typeof clickCandy === "undefined") {
+    clickCandy = () => alert("the clickCandy function is not defined!");
   }
 
   const statsElement = document.querySelector("#stats");
